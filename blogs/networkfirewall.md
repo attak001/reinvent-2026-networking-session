@@ -6,7 +6,7 @@ Total: 171 items (82 blog posts, 89 announcements). Both sections are newest fir
 
 ## Blog posts
 
-| Date | Title |
+| Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Title |
 |---|---|
 | 2026-11-25 | [Introducing context-aware rules for AWS Network Firewall](https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/) |
 | 2026-11-25 | [Introducing AWS Network Firewall Next Generation policy](https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/) |
@@ -93,7 +93,7 @@ Total: 171 items (82 blog posts, 89 announcements). Both sections are newest fir
 
 ## What's New announcements
 
-| Date | Title |
+| Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Title |
 |---|---|
 | 2026-11-20 | [Amazon VPC IPAM policies now support automated internet firewall and AWS Lambda Web Functions and MicroVMs](https://aws.amazon.com/about-aws/whats-new/2026/11/vpc-ipam-policies-firewall-lambda/) |
 | 2026-11-20 | [AWS Network Firewall introduces automated Internet firewall (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-automated-internet/) |
@@ -103,7 +103,7 @@ Total: 171 items (82 blog posts, 89 announcements). Both sections are newest fir
 | 2026-10-21 | [AWS Network Firewall now supports Route 53 Resolved IP Validation](https://aws.amazon.com/about-aws/whats-new/2026/10/network-firewall-route-53-ip-validation/) |
 | 2026-10-08 | [AWS Network Firewall adds wildcard support for container attribute filters](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-network-firewall-container-attributes-wildcard) |
 | 2026-08-17 | [AWS Network Firewall Now Supports Stateful Rule Hit Counts](https://aws.amazon.com/about-aws/whats-new/2026/08/aws-network-firewall-stateful-rule-hit-counts/) |
-| 2026-08-04 | [[Preview Announcement] Re-introducing Forward Proxy as AWS Network Firewall Functionality](https://aws.amazon.com/about-aws/whats-new/2026/08/aws-network-firewall-forward-proxy-preview/) |
+| 2026-08-04 | [\[Preview Announcement\] Re-introducing Forward Proxy as AWS Network Firewall Functionality](https://aws.amazon.com/about-aws/whats-new/2026/08/aws-network-firewall-forward-proxy-preview/) |
 | 2026-06-30 | [AWS Network Firewall now supports container attribute-based inspection for Amazon EKS and Amazon ECS](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-network-firewall-container-attributes-referencing) |
 | 2026-06-25 | [AWS Network Firewall now supports managed threat intelligence rules from VisionHeight](https://aws.amazon.com/about-aws/whats-new/2026/06/network-firewall-visionheight-managed-rules) |
 | 2026-06-22 | [AWS Network Firewall updates default drop action for improved connection reliability](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-network-firewall-updates-default-drop-action) |
