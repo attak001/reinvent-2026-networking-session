@@ -18,6 +18,12 @@ Also see [How the services fit together](#how-the-services-fit-together) and [Re
 
 A managed, stateful and stateless network firewall and intrusion prevention service deployed into VPC subnets through firewall endpoints (Gateway Load Balancer based).
 
+### Architecture links
+- <a href="https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html" target="_blank" rel="noopener noreferrer">What is AWS Network Firewall</a>
+- <a href="https://docs.aws.amazon.com/network-firewall/latest/developerguide/architectures.html" target="_blank" rel="noopener noreferrer">Common firewall architectures and route table layouts</a>
+- <a href="https://aws.amazon.com/blogs/networking-and-content-delivery/deployment-models-for-aws-network-firewall/" target="_blank" rel="noopener noreferrer">Deployment models for AWS Network Firewall (blog)</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/transit-gateway-appliance-scenario.html" target="_blank" rel="noopener noreferrer">Transit Gateway centralized appliance (inspection VPC) scenario</a>
+
 ### Architecture
 - Deploy a **dedicated firewall subnet per Availability Zone** (small, e.g. /28). Do not place other resources in it.
 - Deploy endpoints in **every AZ in use** and keep traffic **AZ-local** to avoid cross-AZ charges and cross-AZ failure dependencies.
@@ -28,7 +34,7 @@ A managed, stateful and stateless network firewall and intrusion prevention serv
 
 ### Guidance from the AWS Security Services Best Practices guide
 
-Source: [Network Firewall best practices guide](https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/) and its [quick reference](https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/quick-reference/docs/). Where this conflicts with the general bullets below, follow this list.
+Source: <a href="https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/" target="_blank" rel="noopener noreferrer">Network Firewall best practices guide</a> and its <a href="https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/quick-reference/docs/" target="_blank" rel="noopener noreferrer">quick reference</a>. Where this conflicts with the general bullets below, follow this list.
 
 **Where it fits**
 - Network Firewall is used most for egress filtering, then east-west (inter-VPC) inspection, then ingress.
@@ -95,9 +101,14 @@ Source: [Network Firewall best practices guide](https://aws.github.io/aws-securi
 
 Filters outbound DNS queries from VPCs resolved through Route 53 Resolver. It blocks access to malicious domains and stops DNS-based exfiltration.
 
+### Architecture links
+- <a href="https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-overview.html" target="_blank" rel="noopener noreferrer">How Route 53 Resolver DNS Firewall works</a>
+- <a href="https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall.html" target="_blank" rel="noopener noreferrer">Route 53 Resolver DNS Firewall</a>
+- <a href="https://aws.github.io/aws-security-services-best-practices/guides/dns-firewall/" target="_blank" rel="noopener noreferrer">DNS Firewall best practices guide</a>
+
 ### Guidance from the AWS Security Services Best Practices guide
 
-Source: [DNS Firewall best practices guide](https://aws.github.io/aws-security-services-best-practices/guides/dns-firewall/).
+Source: <a href="https://aws.github.io/aws-security-services-best-practices/guides/dns-firewall/" target="_blank" rel="noopener noreferrer">DNS Firewall best practices guide</a>.
 
 - Use **AWS managed domain lists** as the first line of defense. AWS keeps them updated.
 - Use **DNS Firewall Advanced** rule groups to detect DNS tunneling and domain generation algorithms (DGAs).
@@ -140,6 +151,11 @@ Source: [DNS Firewall best practices guide](https://aws.github.io/aws-security-s
 
 A managed global network service to build, manage, and monitor a private network that connects VPCs, Transit Gateways, VPNs, SD-WAN, and on-premises sites using a single **core network policy**.
 
+### Architecture links
+- <a href="https://docs.aws.amazon.com/network-manager/latest/cloudwan/cloudwan-what-is.html" target="_blank" rel="noopener noreferrer">What is AWS Cloud WAN</a>
+- <a href="https://docs.aws.amazon.com/network-manager/latest/cloudwan/cloudwan-core-network-edges.html" target="_blank" rel="noopener noreferrer">Core network edges</a>
+- <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/aws-cloud-wan.html" target="_blank" rel="noopener noreferrer">AWS Cloud WAN in the VPC connectivity options whitepaper</a>
+
 ### Design
 - Treat the **core network policy** as code. Store it in version control, review changes, and use the policy's **version history** and rollback.
 - Use **segments** for isolation (for example, `production`, `development`, `shared-services`, `inspection`). Keep segment count modest and aligned to security boundaries.
@@ -170,6 +186,12 @@ A managed global network service to build, manage, and monitor a private network
 ## 4. AWS Transit Gateway
 
 A regional network hub that connects VPCs, VPNs, Direct Connect gateways, and other Transit Gateways.
+
+### Architecture links
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html" target="_blank" rel="noopener noreferrer">How Transit Gateways work</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/transit-gateway-isolated-shared.html" target="_blank" rel="noopener noreferrer">Isolated VPCs with shared services scenario</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/transit-gateway-appliance-scenario.html" target="_blank" rel="noopener noreferrer">Centralized appliance (inspection VPC) scenario</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/tgw-best-design-practices.html" target="_blank" rel="noopener noreferrer">Transit Gateway design best practices</a>
 
 ### Design
 - **Use one Transit Gateway per Region** for most deployments. Add more only for strong isolation or quota reasons.
@@ -203,6 +225,13 @@ A regional network hub that connects VPCs, VPNs, Direct Connect gateways, and ot
 ## 5. AWS Direct Connect
 
 A dedicated private network connection from your premises to AWS.
+
+### Architecture links
+- <a href="https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html" target="_blank" rel="noopener noreferrer">What is AWS Direct Connect</a>
+- <a href="https://aws.amazon.com/directconnect/resiliency-recommendation/" target="_blank" rel="noopener noreferrer">Direct Connect resiliency recommendations</a>
+- <a href="https://docs.aws.amazon.com/directconnect/latest/UserGuide/resiliency_toolkit.html" target="_blank" rel="noopener noreferrer">Resiliency toolkit and failover testing</a>
+- <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/aws-direct-connect.html" target="_blank" rel="noopener noreferrer">Direct Connect in the VPC connectivity options whitepaper</a>
+- <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/aws-direct-connect-aws-transit-gateway.html" target="_blank" rel="noopener noreferrer">Direct Connect with Transit Gateway</a>
 
 ### Resiliency
 - Follow AWS Direct Connect **resiliency recommendations**:
@@ -281,16 +310,17 @@ On-premises ── Direct Connect (2 locations) + VPN backup
 
 ## References
 
-- [AWS Network Firewall Developer Guide](https://docs.aws.amazon.com/network-firewall/latest/developerguide/)
-- [AWS Security Services Best Practices: Network Firewall guide](https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/)
-- [Network Firewall best practices quick reference](https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/quick-reference/docs/)
-- [AWS Security Services Best Practices: Firewall overview (fundamentals)](https://aws.github.io/aws-security-services-best-practices/guides/firewall-overview/fundamentals/docs/)
-- [AWS Security Services Best Practices: DNS Firewall guide](https://aws.github.io/aws-security-services-best-practices/guides/dns-firewall/)
-- [Route 53 Resolver DNS Firewall](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall.html)
-- [AWS Cloud WAN User Guide](https://docs.aws.amazon.com/network-manager/latest/cloudwan/)
-- [AWS Transit Gateway User Guide](https://docs.aws.amazon.com/vpc/latest/tgw/)
-- [Transit Gateway design best practices](https://docs.aws.amazon.com/vpc/latest/tgw/tgw-best-design-practices.html)
-- [AWS Direct Connect User Guide](https://docs.aws.amazon.com/directconnect/latest/UserGuide/)
-- [Direct Connect resiliency recommendations](https://aws.amazon.com/directconnect/resiliency-recommendation/)
-- [AWS Whitepaper: Building a Scalable and Secure Multi-VPC AWS Network Infrastructure](https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/welcome.html)
-- [AWS Well-Architected Framework: Reliability and Security pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+- <a href="https://docs.aws.amazon.com/network-firewall/latest/developerguide/" target="_blank" rel="noopener noreferrer">AWS Network Firewall Developer Guide</a>
+- <a href="https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/" target="_blank" rel="noopener noreferrer">AWS Security Services Best Practices: Network Firewall guide</a>
+- <a href="https://aws.github.io/aws-security-services-best-practices/guides/network-firewall/quick-reference/docs/" target="_blank" rel="noopener noreferrer">Network Firewall best practices quick reference</a>
+- <a href="https://aws.github.io/aws-security-services-best-practices/guides/firewall-overview/fundamentals/docs/" target="_blank" rel="noopener noreferrer">AWS Security Services Best Practices: Firewall overview (fundamentals)</a>
+- <a href="https://aws.github.io/aws-security-services-best-practices/guides/dns-firewall/" target="_blank" rel="noopener noreferrer">AWS Security Services Best Practices: DNS Firewall guide</a>
+- <a href="https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall.html" target="_blank" rel="noopener noreferrer">Route 53 Resolver DNS Firewall</a>
+- <a href="https://docs.aws.amazon.com/network-manager/latest/cloudwan/" target="_blank" rel="noopener noreferrer">AWS Cloud WAN User Guide</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/" target="_blank" rel="noopener noreferrer">AWS Transit Gateway User Guide</a>
+- <a href="https://docs.aws.amazon.com/vpc/latest/tgw/tgw-best-design-practices.html" target="_blank" rel="noopener noreferrer">Transit Gateway design best practices</a>
+- <a href="https://docs.aws.amazon.com/directconnect/latest/UserGuide/" target="_blank" rel="noopener noreferrer">AWS Direct Connect User Guide</a>
+- <a href="https://aws.amazon.com/directconnect/resiliency-recommendation/" target="_blank" rel="noopener noreferrer">Direct Connect resiliency recommendations</a>
+- <a href="https://docs.aws.amazon.com/network-firewall/latest/developerguide/architectures.html" target="_blank" rel="noopener noreferrer">Network Firewall architectures</a>
+- <a href="https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/welcome.html" target="_blank" rel="noopener noreferrer">AWS Whitepaper: Building a Scalable and Secure Multi-VPC AWS Network Infrastructure</a>
+- <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html" target="_blank" rel="noopener noreferrer">AWS Well-Architected Framework: Reliability and Security pillars</a>
