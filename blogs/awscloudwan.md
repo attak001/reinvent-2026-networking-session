@@ -1,8 +1,8 @@
 # AWS Cloud WAN blog posts
 
-Source: [AWS Networking & Content Delivery Blog, AWS Cloud WAN category](https://aws.amazon.com/blogs/networking-and-content-delivery/category/networking-content-delivery/aws-cloud-wan/), plus the main blog feed for the newest posts.
+Source: [AWS Networking & Content Delivery Blog, AWS Cloud WAN category](https://aws.amazon.com/blogs/networking-and-content-delivery/category/networking-content-delivery/aws-cloud-wan/), plus the main blog feed and other AWS blogs (Architecture, Public Sector) for newer posts.
 
-Total: 54 posts (newest first).
+Total: 56 posts (newest first).
 
 | Date | Title |
 |---|---|
@@ -10,12 +10,14 @@ Total: 54 posts (newest first).
 | 2026-11-18 | [Hybrid DNS with Amazon Route 53 Global Resolver for private connections on AWS Cloud WAN](https://aws.amazon.com/blogs/networking-and-content-delivery/hybrid-dns-with-amazon-route-53-global-resolver-for-private-connections-on-aws-cloud-wan/) |
 | 2026-11-16 | [Introducing 1:1 NAT on AWS Transit Gateway and AWS Cloud WAN](https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/) |
 | 2026-11-13 | [Monitoring global traffic with AWS Cloud WAN Flow Logs](https://aws.amazon.com/blogs/networking-and-content-delivery/monitoring-global-traffic-with-aws-cloud-wan-flow-logs/) |
+| 2026-11-09 | [How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN](https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/) |
 | 2026-10-29 | [Designing geo-segmented AWS Cloud WAN with service insertion](https://aws.amazon.com/blogs/networking-and-content-delivery/designing-geo-segmented-aws-cloud-wan-with-service-insertion/) |
 | 2026-10-26 | [Your AWS Networking and Content Delivery guide to re:Invent 2026](https://aws.amazon.com/blogs/networking-and-content-delivery/your-aws-networking-and-content-delivery-guide-to-reinvent-2026/) |
 | 2026-06-30 | [Phased AWS Transit Gateway to AWS Cloud WAN Migration with Terraform and Network MCP Server](https://aws.amazon.com/blogs/networking-and-content-delivery/phased-aws-transit-gateway-to-aws-cloud-wan-migration-with-terraform-and-network-mcp-server/) |
 | 2026-06-26 | [AWS Cloud WAN Routing Policy: Real-World Global Network Scenarios – Part 2](https://aws.amazon.com/blogs/networking-and-content-delivery/aws-cloud-wan-routing-policy-real-world-global-network-scenarios-part-2/) |
 | 2026-06-10 | [Extending SD-WAN Segmentation into AWS Cloud WAN – Part 2](https://aws.amazon.com/blogs/networking-and-content-delivery/extending-sd-wan-segmentation-into-aws-cloud-wan-part-2/) |
 | 2026-06-10 | [Extending SD-WAN Segmentation into AWS Cloud WAN – Part 1](https://aws.amazon.com/blogs/networking-and-content-delivery/extending-sd-wan-segmentation-into-aws-cloud-wan-part-1/) |
+| 2026-06-03 | [Introducing AWS Cloud WAN in AWS GovCloud (US) Regions](https://aws.amazon.com/blogs/publicsector/introducing-aws-cloud-wan-in-aws-govcloud-us-regions/) |
 | 2026-06-03 | [Private connectivity patterns for Amazon Bedrock AgentCore Gateway Targets](https://aws.amazon.com/blogs/networking-and-content-delivery/private-connectivity-patterns-for-amazon-bedrock-agentcore-gateway-targets/) |
 | 2026-05-04 | [Selecting the Right AWS VPN Solution: A Decision Framework](https://aws.amazon.com/blogs/networking-and-content-delivery/selecting-the-right-aws-vpn-solution-a-decision-framework/) |
 | 2026-04-21 | [Centralized ingress inspection architecture in AWS Cloud WAN](https://aws.amazon.com/blogs/networking-and-content-delivery/centralized-ingress-inspection-architecture-in-aws-cloud-wan/) |

@@ -2,10 +2,11 @@
 
 Source: [AWS Networking & Content Delivery Blog, AWS Transit Gateway category](https://aws.amazon.com/blogs/networking-and-content-delivery/category/networking-content-delivery/aws-transit-gateway/)
 
-Total: 109 posts (newest first).
+Total: 110 posts (newest first).
 
 | Date | Title |
 |---|---|
+| 2026-11-25 | [Introducing context-aware rules for AWS Network Firewall](https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/) |
 | 2026-11-19 | [Introducing resource context for firewall policies with AWS Transit Gateway](https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-resource-context-for-firewall-policies-with-aws-transit-gateway/) |
 | 2026-11-19 | [Introducing policy-based routing for AWS Transit Gateway](https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-policy-based-routing-for-aws-transit-gateway/) |
 | 2026-11-16 | [Introducing 1:1 NAT on AWS Transit Gateway and AWS Cloud WAN](https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-11-nat-on-aws-transit-gateway-and-aws-cloud-wan/) |
