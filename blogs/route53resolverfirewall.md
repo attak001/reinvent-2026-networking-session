@@ -2,7 +2,7 @@
 
 Source: AWS blog posts about Route 53 Resolver DNS Firewall (Networking & Content Delivery, Security, AWS News, Architecture, APN, Public Sector and others), plus AWS What's New announcements. Both sections are newest first.
 
-Total: 36 items (18 blog posts, 18 announcements).
+Total: 40 items (18 blog posts, 22 announcements).
 
 ## Blog posts
 
@@ -49,3 +49,7 @@ Total: 36 items (18 blog posts, 18 announcements).
 | 2023-08-25 | [Amazon Route 53 Resolver DNS Firewall available in Middle East (UAE) and Israel (Tel Aviv) Regions](https://aws.amazon.com/about-aws/whats-new/2023/08/amazon-route-53-resolver-dns-firewall-uae-israel/) |
 | 2022-07-15 | [Amazon Route 53 Resolver DNS Firewall now available in the Asia Pacific (Jakarta) Region](https://aws.amazon.com/about-aws/whats-new/2022/07/amazon-route-53-resolver-dns-firewall-asia-pacific-jakarta-region/) |
 | 2022-03-14 | [Amazon Route 53 Resolver DNS Firewall significantly reduces service cost](https://aws.amazon.com/about-aws/whats-new/2022/03/amazon-route-53-resolver-dns-firewall-reduces-service-cost/) |
+| 2021-09-16 | [Route 53 Resolver DNS Firewall Now Available in Asia Pacific (Osaka) Region](https://aws.amazon.com/about-aws/whats-new/2021/09/route-53-resolver-dns-firewall-asia-pacific-osaka-region/) |
+| 2021-04-07 | [Amazon Route 53 Resolver DNS Firewall Generally Available](https://aws.amazon.com/about-aws/whats-new/2021/04/amazon-route-53-resolver-dns-firewall-generally-available/) |
+| 2021-04-01 | [AWS Firewall Manager now supports centralized management of Amazon Route 53 Resolver DNS Firewall](https://aws.amazon.com/about-aws/whats-new/2021/04/aws-firewall-manager-now-supports-centralized-management-of-amazon-route-53-resolver-dns-firewall/) |
+| 2021-03-31 | [Introducing Amazon Route 53 Resolver DNS Firewall](https://aws.amazon.com/about-aws/whats-new/2021/03/introducing-amazon-route-53-resolver-dns-firewall/) |
